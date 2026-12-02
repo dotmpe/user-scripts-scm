@@ -32,8 +32,7 @@ case "${0##*/}" in
   ( run-us-gh.* )
       case "${1:---tag}" in
 
-        ( --configure-org )
-
+        ( --configure-org )      ...
           ;;
 
         ( --fetch )              ${us_gh_pre:?}fetch-repolist.tsv
